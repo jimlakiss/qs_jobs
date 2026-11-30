@@ -490,7 +490,7 @@
             <div class="document-list">
               <% grouped_documents(@working_documents, @project_documents_by_attachment_id).each do |group_name, documents| %>
                 <% group = @project_documents_by_attachment_id[documents.first.id]&.document_group %>
-                <details class="document-group-card" open>
+                <details class="document-group-card">
                   <summary class="document-group-header">
                     <div>
                       <h3 class="h5 mb-0"><%= group_name %></h3>
